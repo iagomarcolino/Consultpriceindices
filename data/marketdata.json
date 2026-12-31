@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T02:17:25.672777+00:00",
+  "generated_at_utc": "2026-12-31T09:45:00.596689+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -29,31 +29,31 @@
     {
       "symbol": "^IXIC",
       "name": "Nasdaq Composite Index",
-      "price": 24729.818359,
+      "price": 24729.820312,
       "vol_annual": 0.19929655,
-      "vol_semiannual": 0.24723341,
-      "vol_quarterly": 0.30809121,
-      "vol_monthly": 0.26700918,
-      "vol_weekly": 0.02410359
+      "vol_semiannual": 0.2472334,
+      "vol_quarterly": 0.3080912,
+      "vol_monthly": 0.26700914,
+      "vol_weekly": 0.0241027
     },
     {
       "symbol": "^NDX",
       "name": "Nasdaq 100 (NDX)",
-      "price": 27555.183594,
+      "price": 27555.179688,
       "vol_annual": 0.21361684,
-      "vol_semiannual": 0.27329099,
+      "vol_semiannual": 0.273291,
       "vol_quarterly": 0.33966756,
-      "vol_monthly": 0.28824087,
-      "vol_weekly": 0.01333149
+      "vol_monthly": 0.28824093,
+      "vol_weekly": 0.01333308
     },
     {
       "symbol": "^GSPTSE",
       "name": "S&P/TSX Composite Index",
-      "price": 35318.871094,
-      "vol_annual": 0.13118285,
-      "vol_semiannual": 0.14274738,
-      "vol_quarterly": 0.17440096,
-      "vol_monthly": 0.12966625,
+      "price": 35318.898438,
+      "vol_annual": 0.13118282,
+      "vol_semiannual": 0.14274731,
+      "vol_quarterly": 0.17440085,
+      "vol_monthly": 0.1296657,
       "vol_weekly": null
     },
     {
@@ -69,122 +69,122 @@
     {
       "symbol": "^FTSE",
       "name": "FTSE 100",
-      "price": 10945.5,
-      "vol_annual": 0.10931971,
-      "vol_semiannual": 0.10944109,
-      "vol_quarterly": 0.12901323,
-      "vol_monthly": 0.11750286,
+      "price": null,
+      "vol_annual": null,
+      "vol_semiannual": null,
+      "vol_quarterly": null,
+      "vol_monthly": null,
       "vol_weekly": null
     },
     {
       "symbol": "^FTMC",
       "name": "FTSE 250",
-      "price": 24906.5,
-      "vol_annual": 0.1206837,
-      "vol_semiannual": 0.11406007,
-      "vol_quarterly": 0.12607775,
-      "vol_monthly": 0.09919196,
-      "vol_weekly": null
+      "price": 24762.759766,
+      "vol_annual": 0.12059544,
+      "vol_semiannual": 0.11344248,
+      "vol_quarterly": 0.12446835,
+      "vol_monthly": 0.09638067,
+      "vol_weekly": 0.05061332
     },
     {
       "symbol": "^FCHI",
       "name": "CAC 40 (France)",
-      "price": 8396.089844,
-      "vol_annual": 0.13686517,
-      "vol_semiannual": 0.12603599,
-      "vol_quarterly": 0.13903962,
-      "vol_monthly": 0.12467145,
-      "vol_weekly": null
+      "price": 8349.620117,
+      "vol_annual": 0.13676695,
+      "vol_semiannual": 0.12538322,
+      "vol_quarterly": 0.13760649,
+      "vol_monthly": 0.120163,
+      "vol_weekly": 0.06407682
     },
     {
       "symbol": "^AEX",
       "name": "AEX (Netherlands)",
-      "price": 1145.75,
-      "vol_annual": 0.12819469,
-      "vol_semiannual": 0.11941006,
-      "vol_quarterly": 0.14496766,
-      "vol_monthly": 0.12014608,
-      "vol_weekly": null
+      "price": 1144.26001,
+      "vol_annual": 0.12801569,
+      "vol_semiannual": 0.11850577,
+      "vol_quarterly": 0.14263698,
+      "vol_monthly": 0.1140037,
+      "vol_weekly": 0.0312023
     },
     {
       "symbol": "^BFX",
       "name": "BEL 20 (Belgium)",
-      "price": 6233.589844,
-      "vol_annual": 0.13282355,
-      "vol_semiannual": 0.13321897,
-      "vol_quarterly": 0.15651753,
-      "vol_monthly": 0.11279285,
-      "vol_weekly": null
+      "price": 6221.939941,
+      "vol_annual": 0.13262828,
+      "vol_semiannual": 0.13221129,
+      "vol_quarterly": 0.15418827,
+      "vol_monthly": 0.106728,
+      "vol_weekly": 0.0233118
     },
     {
       "symbol": "^GDAXI",
       "name": "DAX 40 (Germany)",
-      "price": 26493.640625,
-      "vol_annual": 0.15644369,
-      "vol_semiannual": 0.14664393,
-      "vol_quarterly": 0.17811806,
-      "vol_monthly": 0.15208125,
-      "vol_weekly": null
+      "price": 26585.060547,
+      "vol_annual": 0.15626534,
+      "vol_semiannual": 0.1460994,
+      "vol_quarterly": 0.17666508,
+      "vol_monthly": 0.1474829,
+      "vol_weekly": 0.02210502
     },
     {
       "symbol": "^MDAXI",
       "name": "MDAX (Germany Mid Caps)",
-      "price": 31508.5,
-      "vol_annual": 0.17703599,
-      "vol_semiannual": 0.15242938,
-      "vol_quarterly": 0.17463403,
-      "vol_monthly": 0.13394463,
-      "vol_weekly": null
+      "price": 31511.050781,
+      "vol_annual": 0.17681062,
+      "vol_semiannual": 0.15179828,
+      "vol_quarterly": 0.1731247,
+      "vol_monthly": 0.12995247,
+      "vol_weekly": 0.06685883
     },
     {
       "symbol": "^SSMI",
       "name": "SMI - Swiss Market Index",
-      "price": 15106.599609,
-      "vol_annual": 0.11698667,
-      "vol_semiannual": 0.11088937,
-      "vol_quarterly": 0.12056233,
-      "vol_monthly": 0.10027139,
-      "vol_weekly": null
+      "price": 15105.530273,
+      "vol_annual": 0.11683707,
+      "vol_semiannual": 0.11043308,
+      "vol_quarterly": 0.11956799,
+      "vol_monthly": 0.09710301,
+      "vol_weekly": 0.04398203
     },
     {
       "symbol": "^SSHI",
       "name": "SPI - Swiss Performance Index",
-      "price": 21280.660156,
-      "vol_annual": 0.10909719,
-      "vol_semiannual": 0.10238155,
-      "vol_quarterly": 0.11285119,
-      "vol_monthly": 0.09512506,
-      "vol_weekly": null
+      "price": 21265.929688,
+      "vol_annual": 0.10896184,
+      "vol_semiannual": 0.10197196,
+      "vol_quarterly": 0.11196206,
+      "vol_monthly": 0.09212106,
+      "vol_weekly": 0.02331036
     },
     {
       "symbol": "^BSESN",
       "name": "SENSEX (India)",
-      "price": 82181.976562,
-      "vol_annual": 0.12776722,
-      "vol_semiannual": 0.1296616,
-      "vol_quarterly": 0.15711323,
-      "vol_monthly": 0.0893517,
-      "vol_weekly": null
+      "price": 81927.0,
+      "vol_annual": 0.1276477,
+      "vol_semiannual": 0.12924179,
+      "vol_quarterly": 0.15567114,
+      "vol_monthly": 0.0904345,
+      "vol_weekly": 0.10128949
     },
     {
       "symbol": "^NSEI",
       "name": "NIFTY 50 (India)",
-      "price": 25274.849609,
-      "vol_annual": 0.12541803,
-      "vol_semiannual": 0.12680061,
-      "vol_quarterly": 0.15395048,
-      "vol_monthly": 0.08649316,
-      "vol_weekly": null
+      "price": 25243.25,
+      "vol_annual": 0.12534546,
+      "vol_semiannual": 0.12659703,
+      "vol_quarterly": 0.15280046,
+      "vol_monthly": 0.08997572,
+      "vol_weekly": 0.11938762
     },
     {
       "symbol": "^BVSP",
       "name": "Ibovespa (IBOV)",
-      "price": 168104.046875,
-      "vol_annual": 0.21891457,
+      "price": 168104.0,
+      "vol_annual": 0.21891458,
       "vol_semiannual": 0.31465037,
-      "vol_quarterly": 0.38637102,
-      "vol_monthly": 0.1303707,
-      "vol_weekly": 0.09031361
+      "vol_quarterly": 0.38637101,
+      "vol_monthly": 0.13037067,
+      "vol_weekly": 0.09031674
     },
     {
       "symbol": "^IBX50",
@@ -209,12 +209,12 @@
     {
       "symbol": "^N225",
       "name": "Nikkei 225",
-      "price": 60755.808594,
-      "vol_annual": 0.26324777,
-      "vol_semiannual": 0.29525981,
-      "vol_quarterly": 0.31189589,
-      "vol_monthly": 0.26320725,
-      "vol_weekly": 0.17382959
+      "price": 61060.460938,
+      "vol_annual": 0.26292026,
+      "vol_semiannual": 0.29407057,
+      "vol_quarterly": 0.3094753,
+      "vol_monthly": 0.25677571,
+      "vol_weekly": 0.14584935
     },
     {
       "symbol": "1306.T",
@@ -229,37 +229,37 @@
     {
       "symbol": "^KS11",
       "name": "KOSPI (South Korea)",
-      "price": 5238.439941,
-      "vol_annual": 0.4776843,
-      "vol_semiannual": 0.60098397,
-      "vol_quarterly": 0.53624752,
-      "vol_monthly": 0.40633377,
-      "vol_weekly": null
+      "price": 5177.799805,
+      "vol_annual": 0.47718116,
+      "vol_semiannual": 0.59846325,
+      "vol_quarterly": 0.53168138,
+      "vol_monthly": 0.39659721,
+      "vol_weekly": 0.34563101
     },
     {
       "symbol": "^KQ11",
       "name": "KOSDAQ (South Korea)",
-      "price": 761.799988,
-      "vol_annual": 0.43575626,
-      "vol_semiannual": 0.52000819,
-      "vol_quarterly": 0.52116173,
-      "vol_monthly": 0.40964388,
-      "vol_weekly": null
+      "price": 779.109985,
+      "vol_annual": 0.43556108,
+      "vol_semiannual": 0.51868936,
+      "vol_quarterly": 0.5191479,
+      "vol_monthly": 0.40451845,
+      "vol_weekly": 0.10864199
     },
     {
       "symbol": "000001.SS",
       "name": "SSE Composite Index (Shanghai)",
-      "price": 3580.513184,
-      "vol_annual": 0.13534051,
-      "vol_semiannual": 0.15316648,
-      "vol_quarterly": 0.1487183,
-      "vol_monthly": 0.08138329,
-      "vol_weekly": 0.07831605
+      "price": 3610.97168,
+      "vol_annual": 0.13521257,
+      "vol_semiannual": 0.15264021,
+      "vol_quarterly": 0.14796001,
+      "vol_monthly": 0.08686917,
+      "vol_weekly": 0.0945019
     },
     {
       "symbol": "000300.SS",
       "name": "CSI 300 (Shanghai + Shenzhen)",
-      "price": 3949.050781,
+      "price": 3985.797363,
       "vol_annual": null,
       "vol_semiannual": null,
       "vol_quarterly": null,
@@ -269,17 +269,17 @@
     {
       "symbol": "399001.SZ",
       "name": "SZSE Component Index (Shenzhen)",
-      "price": 10371.541016,
-      "vol_annual": 0.24878157,
-      "vol_semiannual": 0.30999576,
-      "vol_quarterly": 0.30687372,
-      "vol_monthly": 0.19083994,
-      "vol_weekly": 0.16311806
+      "price": 10497.768555,
+      "vol_annual": 0.24850693,
+      "vol_semiannual": 0.30867181,
+      "vol_quarterly": 0.30453689,
+      "vol_monthly": 0.1945738,
+      "vol_weekly": 0.18917414
     },
     {
       "symbol": "399006.SZ",
       "name": "ChiNext Index (Shenzhen)",
-      "price": 2196.156006,
+      "price": 2227.200195,
       "vol_annual": null,
       "vol_semiannual": null,
       "vol_quarterly": null,
@@ -289,32 +289,32 @@
     {
       "symbol": "^HSI",
       "name": "Hang Seng Index (HK50)",
-      "price": 22611.929688,
-      "vol_annual": 0.17815313,
-      "vol_semiannual": 0.16356769,
-      "vol_quarterly": 0.18185124,
-      "vol_monthly": 0.12421208,
-      "vol_weekly": null
+      "price": 22773.480469,
+      "vol_annual": 0.17789059,
+      "vol_semiannual": 0.1628972,
+      "vol_quarterly": 0.18015168,
+      "vol_monthly": 0.12237884,
+      "vol_weekly": 0.06343665
     },
     {
       "symbol": "^AXJO",
       "name": "S&P/ASX 200",
-      "price": 8985.099609,
-      "vol_annual": 0.1182687,
-      "vol_semiannual": 0.11572244,
-      "vol_quarterly": 0.132611,
-      "vol_monthly": 0.13968086,
-      "vol_weekly": null
+      "price": 8994.5,
+      "vol_annual": 0.11819008,
+      "vol_semiannual": 0.11552797,
+      "vol_quarterly": 0.13184753,
+      "vol_monthly": 0.13521142,
+      "vol_weekly": 0.098284
     },
     {
       "symbol": "^STI",
       "name": "Straits Times Index (Singapore)",
-      "price": 4840.580078,
-      "vol_annual": 0.11278625,
-      "vol_semiannual": 0.13090895,
-      "vol_quarterly": 0.15115369,
-      "vol_monthly": 0.17335839,
-      "vol_weekly": null
+      "price": 4846.560059,
+      "vol_annual": 0.11265317,
+      "vol_semiannual": 0.13005859,
+      "vol_quarterly": 0.14871637,
+      "vol_monthly": 0.16468309,
+      "vol_weekly": 0.16022207
     }
   ]
 }
