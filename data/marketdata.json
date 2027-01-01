@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T12:23:28.605860+00:00",
+  "generated_at_utc": "2027-01-01T20:17:35.163682+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -29,12 +29,12 @@
     {
       "symbol": "^IXIC",
       "name": "Nasdaq Composite Index",
-      "price": 24493.169922,
-      "vol_annual": 0.19944601,
-      "vol_semiannual": 0.24679427,
-      "vol_quarterly": 0.30815569,
-      "vol_monthly": 0.26920555,
-      "vol_weekly": 0.02763247
+      "price": null,
+      "vol_annual": null,
+      "vol_semiannual": null,
+      "vol_quarterly": null,
+      "vol_monthly": null,
+      "vol_weekly": null
     },
     {
       "symbol": "^NDX",
@@ -159,22 +159,22 @@
     {
       "symbol": "^BSESN",
       "name": "SENSEX (India)",
-      "price": 82228.828125,
-      "vol_annual": 0.12754822,
-      "vol_semiannual": 0.12960297,
-      "vol_quarterly": 0.15540529,
-      "vol_monthly": 0.09477209,
-      "vol_weekly": 0.11135627
+      "price": 82249.1875,
+      "vol_annual": 0.12771851,
+      "vol_semiannual": 0.13017684,
+      "vol_quarterly": 0.15681142,
+      "vol_monthly": 0.09748109,
+      "vol_weekly": 0.13613575
     },
     {
       "symbol": "^NSEI",
       "name": "NIFTY 50 (India)",
-      "price": 25275.5,
-      "vol_annual": 0.12520227,
-      "vol_semiannual": 0.12688837,
-      "vol_quarterly": 0.15239623,
-      "vol_monthly": 0.09356574,
-      "vol_weekly": 0.11685445
+      "price": 25309.900391,
+      "vol_annual": 0.12536455,
+      "vol_semiannual": 0.12742967,
+      "vol_quarterly": 0.15370812,
+      "vol_monthly": 0.09626782,
+      "vol_weekly": 0.14308751
     },
     {
       "symbol": "^BVSP",
